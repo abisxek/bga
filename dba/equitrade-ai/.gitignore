@@ -1,0 +1,27 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/ai/__pycache__/
+backend/trading/__pycache__/
+backend/ws/__pycache__/
+backend/models/
+backend/equitrade.db
+**/__pycache__/
+*.py[cod]
+*.pyo
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/tsconfig.tsbuildinfo
+
+# Contracts
+contracts/node_modules/
+contracts/cache/
+contracts/artifacts/
+
+# Env / secrets
+backend/.env
+
+# OS
+.DS_Store

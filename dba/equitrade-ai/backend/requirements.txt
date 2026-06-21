@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+websockets
+pybit
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+pandas-ta
+sqlalchemy
+python-dotenv
+web3
+httpx
+joblib
+scipy
